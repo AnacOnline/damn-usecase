@@ -1,253 +1,245 @@
 # damn-usecase
 
-<h3 align="center">Stop memorizing. Start understanding.</h3>
+### Stop memorizing. Start understanding.
 
-<p align="center">
 A collection of practical programming use cases, patterns, examples, techniques, and exercises.
-<br>
-Learn by doing. Understand by experimenting.
-</p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen" alt="GitHub Pages">
-<img src="https://img.shields.io/badge/Built%20with-Jekyll-red" alt="Jekyll">
-<img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
-</p>
+**Learn by doing. Understand by experimenting.**
+
+---
 
 ## 📖 About
 
-damn-usecase is an open learning repository designed to explore programming concepts through practical examples rather than just theory.
+**damn-usecase** is an open learning repository designed to explore programming concepts through practical examples rather than just theory.
 
 The goal is simple:
 
-Understand how a concept works.
-Discover why it exists.
-Learn when to use it.
-Explore real-world applications.
-Practice through exercises and examples.
+* **Understand** how a concept works.
+* **Discover** why it exists.
+* **Learn** when to use it.
+* **Explore** real-world applications.
+* **Practice** through exercises and examples.
 
-Instead of memorizing syntax, focus on understanding the logic behind it.
+> Instead of memorizing syntax, focus on understanding the logic behind it.
+
+---
 
 ## 🌐 Website
 
-Explore the learning platform:
+Explore the learning platform directly online:
 
-<p align="center">
-<a href="https://rocker-bell.github.io/damn-usecase/">
-<strong>damn-usecase – Learn by doing →</strong>
-</a>
-</p>
+---
 
 ## 📚 Topics
-1. Regular Expressions
+
+### 1. Regular Expressions
 
 Learn how to recognize, validate, extract, and manipulate text using regular expressions.
 
-### Topics include:
+**Topics include:**
 
-- Regex fundamentals
-- Character classes
-- Quantifiers
-- Anchors
-- Groups and capturing
-- Lookaheads and lookbehinds
-- Backreferences
-- Email validation
-- IPv4 address validation
-- URL validation
-- Text extraction and pattern matching
+* Regex fundamentals
+* Character classes, quantifiers, and anchors
+* Groups, capturing, and backreferences
+* Lookaheads and lookbehinds
+* Email, IPv4 address, and URL validation
+* Text extraction and pattern matching
 
-2. Programming
+### 2. Programming
 
 Explore programming concepts and understand how they work in practice.
 
-### Topics include:
+**Topics include:**
 
-- C and C++ fundamentals
-- Variables and data types
-- Pointers and memory management
-- Functions
-- Data structures
-- Stack and Queue
-- Algorithms
-- Time and space complexity
+* C and C++ fundamentals
+* Variables, data types, pointers, and memory management
+* Functions
+* Data structures (Stack, Queue, etc.)
+* Algorithms, time and space complexity
 
-3. Developer Tools
+### 3. Developer Tools
 
 Learn practical tools and techniques used in everyday development.
 
-### Topics include:
+**Topics include:**
 
-- Git and GitHub
-- Linux commands
-- Command-line utilities
-- Shell scripting
-- Development workflows
+* Git and GitHub
+* Linux commands and command-line utilities
+* Shell scripting
+* Development workflows
 
-
-4. Real-world Use Cases
+### 4. Real-World Use Cases
 
 Discover how programming concepts solve practical problems.
 
-Examples include:
+**Examples include:**
 
-- Data validation
-- Text processing
-- Log analysis
-- Data extraction
-- Input validation
-- Pattern matching
-- Automation
-- Problem-solving techniques
+* Data and input validation
+* Text processing and pattern matching
+* Log analysis and data extraction
+* Automation and problem-solving techniques
 
-5. Exercises
+### 5. Exercises
 
-Practice what you learn through programming challenges.
+Practice what you learn through programming challenges across three difficulty levels:
 
-### Learning levels:
+* 🟢 **Beginner**
+* 🟡 **Intermediate**
+* 🔴 **Advanced**
 
-- Beginner
-- Intermediate
-- Advanced
+---
 
-📂 Repository Structure
-text
+## 📂 Repository Structure
+
+```text
 damn-usecase/
-│
 ├── exercises/
 │   └── index.md
-│
 ├── regex/
 │   ├── email-validation.md
 │   └── index.md
-│
 ├── usecases/
 │   └── index.md
-│
 ├── Gemfile
 ├── Gemfile.lock
 ├── _config.yml
 ├── index.md
 └── README.md
 
-🗂️ Project Organization
-File / Directory	Description
-index.md	Website homepage
-README.md	Repository documentation
-_config.yml	Jekyll configuration
-Gemfile	Ruby dependencies
-regex/	Regular expression lessons
-usecases/	Practical programming examples
-exercises/	Programming challenges
-🎯 Learning Approach
+```
 
-- Each topic aims to follow a practical learning structure.
+---
 
-Section	Purpose
-Concept	Understand the fundamentals
-Objective	Know what you are trying to achieve
-Pattern / Code	Explore the implementation
-Examples	See valid and invalid cases
-Explanation	Understand how it works
-Use Cases	Discover practical applications
-Exercises	Practice independently
+## 🗂️ Project Organization
 
-- The objective is not simply to provide solutions, but to explain the reasoning behind them.
+| File / Directory | Description |
+| --- | --- |
+| `index.md` | Website homepage |
+| `README.md` | Repository documentation |
+| `_config.yml` | Jekyll configuration |
+| `Gemfile` | Ruby dependencies |
+| `regex/` | Regular expression lessons |
+| `usecases/` | Practical programming examples |
+| `exercises/` | Programming challenges |
 
-🛣️ Learning Roadmap
-Level	Focus	Goal
-01 – Beginner	Fundamentals and syntax	Build a foundation
-02 – Intermediate	Groups, quantifiers, structures	Understand patterns
-03 – Advanced	Complex techniques and algorithms	Solve challenging problems
-04 – Practical	Validation, extraction, parsing	Apply knowledge to real problems
+---
 
-💻 Technologies
+## 🎯 Learning Approach
 
-- Depending on the topic, examples and exercises may use:
+Each topic follows a practical learning structure. The objective is not simply to provide solutions, but to explain the reasoning behind them.
 
-- C / C++
-- Python
-- JavaScript
-- PHP
-- Bash
-- Regular Expressions
-- Git and GitHub
-- Linux
-- Jekyll
-⚙️ Run Locally
+| Section | Purpose |
+| --- | --- |
+| **Concept** | Understand the fundamentals |
+| **Objective** | Know what you are trying to achieve |
+| **Pattern / Code** | Explore the implementation |
+| **Examples** | See valid and invalid cases |
+| **Explanation** | Understand how it works |
+| **Use Cases** | Discover practical applications |
+| **Exercises** | Practice independently |
 
-- The website is built using Jekyll and the Just the Docs theme.
+---
 
-### Requirements =
-+ Ruby
-+ RubyGems
-+ Bundler
-+ Installation
+## 🛣️ Learning Roadmap
 
-1. Clone the repository
+| Level | Focus | Goal |
+| --- | --- | --- |
+| **01 – Beginner** | Fundamentals and syntax | Build a solid foundation |
+| **02 – Intermediate** | Groups, quantifiers, structures | Understand core patterns |
+| **03 – Advanced** | Complex techniques and algorithms | Solve challenging problems |
+| **04 – Practical** | Validation, extraction, parsing | Apply knowledge to real-world tasks |
 
-bash
+---
+
+## 💻 Technologies
+
+Depending on the topic, examples and exercises may use:
+
+* **Languages:** C / C++, Python, JavaScript, PHP, Bash
+* **Tools & Standards:** Regular Expressions, Git & GitHub, Linux, Jekyll
+
+---
+
+## ⚙️ Run Locally
+
+The website is built using **Jekyll** and the **Just the Docs** theme.
+
+### Prerequisites
+
+* Ruby
+* RubyGems
+* Bundler
+
+### Installation
+
+1. **Clone the repository:**
+```bash
 git clone https://github.com/rocker-bell/damn-usecase.git
 
+```
 
-2. Enter the project directory
 
-bash
+2. **Enter the project directory:**
+```bash
 cd damn-usecase
 
+```
 
-3. Install dependencies
 
-bash
+3. **Install dependencies:**
+```bash
 bundle install
 
+```
 
-4. Start the local development server
 
-bash
+4. **Start the local development server:**
+```bash
 bundle exec jekyll serve
 
+```
 
-5. Open your browser
 
-text
+5. **Open your browser and visit:**
+```text
 http://localhost:4000/damn-usecase/
 
-🤝 Contributing
+```
 
-### Contributions, suggestions, corrections, and new examples are welcome.
 
-How to contribute ?
-+ Fork the repository.
-+ Create a new branch.
-+ Add your example, exercise, or improvement.
-+ Commit your changes.
-+ Submit a Pull Request.
-+ Star the repository
 
-### Contribution Guidelines
+---
 
-+ When contributing, try to keep examples:
+## 🤝 Contributing
 
-- Simple and understandable.
-- Practical and relevant.
-- Properly explained.
+Contributions, suggestions, corrections, and new examples are always welcome!
 
-Consistent with the project's learning approach.
-💡 Philosophy
+### How to Contribute
 
-Programming is not about memorizing everything.
+1. **Fork** the repository.
+2. **Create** a new branch (`git checkout -b feature/your-usecase`).
+3. **Add** your example, exercise, or improvement.
+4. **Commit** your changes (`git commit -m "Add new use case"`).
+5. **Submit** a Pull Request.
+6. ⭐ **Star the repository** if you find it useful!
 
-It is about understanding concepts, recognizing problems, and knowing which tools to use.
+### Guidelines
 
-Don't just learn how something works. Learn when, why, and where to use it.
+When contributing, please ensure your examples are:
 
-### 👨‍💻 Author
+* Simple and understandable
+* Practical and relevant
+* Properly explained and consistent with the project's learning structure
 
-Created and maintained by @AnassOnline.
+---
 
-<p align="center">
-<strong>damn-usecase</strong>
-<br>
-<em>Practical knowledge, one use case at a time.</em>
-</p>
+## 💡 Philosophy
+
+> Programming is not about memorizing everything. It is about understanding concepts, recognizing problems, and knowing which tools to use.
+> **Don't just learn how something works. Learn when, why, and where to use it.**
+
+---
+
+## 👨‍💻 Author
+
+Created and maintained by [@AnasOnline](https://www.google.com/search?q=https://github.com/AnassOnline).
