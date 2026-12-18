@@ -78,6 +78,7 @@ Discover how programming concepts solve practical problems.
 **Examples include:**
 
 * Data and input validation
+* HTML output escaping and XSS prevention with `htmlspecialchars()`
 * Text processing and pattern matching
 * Log analysis and data extraction
 * Automation and problem-solving techniques
@@ -110,6 +111,7 @@ damn-usecase/
 │   └── url-validation.md
 ├── usecases/
 │   ├── email-validation.md
+│   ├── htmlspecialchars.md
 │   ├── index.md
 │   ├── ip-address.md
 │   └── url-validation.md

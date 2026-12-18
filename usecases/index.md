@@ -11,11 +11,12 @@ permalink: /usecases/
 
 Discover how regular expressions and programming concepts solve practical development problems.
 
-## Validation in practice
+## Validation and escaping in practice
 
 - [Email Validation]({{ '/usecases/email-validation/' | relative_url }}) — check an email address on the server before creating an account.
 - [IPv4 Address]({{ '/usecases/ip-address/' | relative_url }}) — validate an IPv4 address submitted through a form or a configuration file.
 - [URL Validation]({{ '/usecases/url-validation/' | relative_url }}) — accept only safe HTTP and HTTPS links.
+- [htmlspecialchars]({{ '/usecases/htmlspecialchars/' | relative_url }}) — escape user-submitted text before displaying it in HTML.
 
 ## Related lessons
 
