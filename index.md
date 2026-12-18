@@ -2,6 +2,7 @@
 layout: home
 title: Home
 nav_enabled: true
+nav_order: 1
 ---
 
 # damn-usecase

@@ -28,6 +28,8 @@ The goal is simple:
 
 Explore the learning platform directly online:
 
+**👉 [https://anaconline.github.io/damn-usecase/](https://anaconline.github.io/damn-usecase/)**
+
 ---
 
 ## 📚 Topics
@@ -43,6 +45,7 @@ Learn how to recognize, validate, extract, and manipulate text using regular exp
 * Groups, capturing, and backreferences
 * Lookaheads and lookbehinds
 * Email, IPv4 address, and URL validation
+* HTML escaping with `htmlspecialchars()`
 * Text extraction and pattern matching
 
 ### 2. Programming
@@ -96,16 +99,26 @@ damn-usecase/
 ├── exercises/
 │   └── index.md
 ├── regex/
+│   ├── basics.md
+│   ├── character-classes.md
 │   ├── email-validation.md
-│   └── index.md
+│   ├── groups.md
+│   ├── htmlspecialchars.md
+│   ├── index.md
+│   ├── ip-address.md
+│   ├── quantifiers.md
+│   └── url-validation.md
 ├── usecases/
-│   └── index.md
+│   ├── email-validation.md
+│   ├── index.md
+│   ├── ip-address.md
+│   └── url-validation.md
+├── .gitignore
 ├── Gemfile
 ├── Gemfile.lock
 ├── _config.yml
 ├── index.md
 └── README.md
-
 ```
 
 ---
@@ -174,7 +187,7 @@ The website is built using **Jekyll** and the **Just the Docs** theme.
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/rocker-bell/damn-usecase.git
+git clone https://github.com/AnacOnline/damn-usecase.git
 
 ```
 
@@ -242,4 +255,4 @@ When contributing, please ensure your examples are:
 
 ## 👨‍💻 Author
 
-Created and maintained by [@AnasOnline](https://www.google.com/search?q=https://github.com/AnassOnline).
+Created and maintained by [@AnacOnline](https://github.com/AnacOnline).
