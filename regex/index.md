@@ -27,3 +27,4 @@ Learn regex step by step, from the fundamentals to practical validation patterns
 ## Escaping and security
 
 - [htmlspecialchars]({{ '/regex/htmlspecialchars/' | relative_url }}) — escape HTML special characters so user input is displayed safely.
+- [str_replace]({{ '/regex/str-replace/' | relative_url }}) — replace literal text, redact secrets and clean input, and learn why replacement alone does not stop injection.
