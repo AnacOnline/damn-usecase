@@ -89,3 +89,4 @@ Regex validation and `htmlspecialchars()` solve two different problems and work 
 - [Email Validation]({{ '/regex/email-validation/' | relative_url }})
 - [URL Validation]({{ '/regex/url-validation/' | relative_url }})
 - [Regex Basics]({{ '/regex/basics/' | relative_url }})
+- [XSS (Cross-Site Scripting)]({{ '/exploits/xss/' | relative_url }}) — how XSS is exploited and defended against with `str_replace()` and `htmlspecialchars()`

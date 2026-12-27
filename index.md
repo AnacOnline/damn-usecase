@@ -30,6 +30,12 @@ Discover how regex solves practical development problems.
 
 [Explore Use Cases →]({{ '/usecases/' | relative_url }})
 
+### Exploits
+
+See how common vulnerabilities are exploited, starting with XSS and how to defend against it.
+
+[Explore Exploits →]({{ '/exploits/' | relative_url }})
+
 ### Exercises
 
 Challenge yourself with practical problems and solutions.
@@ -46,6 +52,7 @@ Challenge yourself with practical problems and solutions.
 | 02 - Intermediate | Groups, quantifiers, anchors |
 | 03 - Advanced | Lookarounds, backreferences |
 | 04 - Practical | Validation, extraction, parsing |
+| 05 - Security | Exploits, XSS, escaping and defense |
 
 ---
 

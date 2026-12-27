@@ -83,7 +83,18 @@ Discover how programming concepts solve practical problems.
 * Log analysis and data extraction
 * Automation and problem-solving techniques
 
-### 5. Exercises
+### 5. Exploits
+
+Understand how common vulnerabilities are exploited in practice, and how to defend against them.
+
+**Topics include:**
+
+* Cross-Site Scripting (XSS): reflected, stored and DOM-based payloads
+* Why blocklists built with `str_replace()` fail
+* Output escaping with `htmlspecialchars()` and defense in depth
+* Secure coding habits: context-aware escaping, CSP, cookie flags
+
+### 6. Exercises
 
 Practice what you learn through programming challenges across three difficulty levels:
 
@@ -99,6 +110,9 @@ Practice what you learn through programming challenges across three difficulty l
 damn-usecase/
 ├── exercises/
 │   └── index.md
+├── exploits/
+│   ├── index.md
+│   └── xss.md
 ├── regex/
 │   ├── basics.md
 │   ├── character-classes.md
@@ -108,6 +122,7 @@ damn-usecase/
 │   ├── index.md
 │   ├── ip-address.md
 │   ├── quantifiers.md
+│   ├── str-replace.md
 │   └── url-validation.md
 ├── usecases/
 │   ├── email-validation.md
@@ -135,6 +150,7 @@ damn-usecase/
 | `Gemfile` | Ruby dependencies |
 | `regex/` | Regular expression lessons |
 | `usecases/` | Practical programming examples |
+| `exploits/` | Security exploits and their defenses (starting with XSS) |
 | `exercises/` | Programming challenges |
 
 ---

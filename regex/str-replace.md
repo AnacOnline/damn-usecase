@@ -257,3 +257,4 @@ if ($path === false || !str_starts_with($path, $base . DIRECTORY_SEPARATOR)) {
 - [Email Validation]({{ '/regex/email-validation/' | relative_url }}) — validate an email address before storing or using it.
 - [URL Validation]({{ '/regex/url-validation/' | relative_url }}) — accept only safe HTTP and HTTPS links.
 - [Regex Basics]({{ '/regex/basics/' | relative_url }}) — understand the patterns used for validation.
+- [XSS (Cross-Site Scripting)]({{ '/exploits/xss/' | relative_url }}) — see why `str_replace()` alone does not stop XSS and how to combine it with `htmlspecialchars()`.

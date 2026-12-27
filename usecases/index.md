@@ -24,3 +24,4 @@ Discover how regular expressions and programming concepts solve practical develo
 - [IPv4 Address pattern]({{ '/regex/ip-address/' | relative_url }})
 - [URL Validation pattern]({{ '/regex/url-validation/' | relative_url }})
 - [htmlspecialchars]({{ '/regex/htmlspecialchars/' | relative_url }}) — escape values before displaying them in HTML
+- [XSS]({{ '/exploits/xss/' | relative_url }}) — see how XSS is exploited and defended against with `str_replace()` and `htmlspecialchars()`

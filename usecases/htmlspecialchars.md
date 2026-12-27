@@ -68,6 +68,7 @@ Inside an attribute:
 
 ## Related concepts
 
+- [XSS (Cross-Site Scripting)]({{ '/exploits/xss/' | relative_url }}) — how XSS is exploited and defended against with `str_replace()` and `htmlspecialchars()`
 - [htmlspecialchars (regex section)]({{ '/regex/htmlspecialchars/' | relative_url }})
 - [Email Validation]({{ '/usecases/email-validation/' | relative_url }})
 - [URL Validation]({{ '/usecases/url-validation/' | relative_url }})
