@@ -32,9 +32,15 @@ Discover how regex solves practical development problems.
 
 ### Exploits
 
-See how common vulnerabilities are exploited, starting with XSS and how to defend against it.
+See how common vulnerabilities such as XSS and SQL injection are exploited, and how to defend against them.
 
 [Explore Exploits →]({{ '/exploits/' | relative_url }})
+
+### SQL
+
+Learn SQL step by step, from simple beginner requests to joins, window functions and query plans.
+
+[Explore SQL →]({{ '/sql/' | relative_url }})
 
 ### Exercises
 
@@ -52,7 +58,8 @@ Challenge yourself with practical problems and solutions.
 | 02 - Intermediate | Groups, quantifiers, anchors |
 | 03 - Advanced | Lookarounds, backreferences |
 | 04 - Practical | Validation, extraction, parsing |
-| 05 - Security | Exploits, XSS, escaping and defense |
+| 05 - Security | Exploits, XSS, SQL injection, escaping and defense |
+| 06 - Databases | SQL requests, joins, aggregation and transactions |
 
 ---
 

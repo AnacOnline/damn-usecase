@@ -92,9 +92,21 @@ Understand how common vulnerabilities are exploited in practice, and how to defe
 * Cross-Site Scripting (XSS): reflected, stored and DOM-based payloads
 * Why blocklists built with `str_replace()` fail
 * Output escaping with `htmlspecialchars()` and defense in depth
+* SQL injection (SQLi): payloads, similar use cases and prepared statements
 * Secure coding habits: context-aware escaping, CSP, cookie flags
 
-### 6. Exercises
+### 6. SQL
+
+Learn Structured Query Language step by step, from simple requests to advanced analytical queries.
+
+**Topics include:**
+
+* Beginner: `SELECT`, `WHERE`, `ORDER BY`, `INSERT`, `UPDATE`, `DELETE`
+* Intermediate: joins, `GROUP BY`, aggregates, subqueries and `CASE`
+* Advanced: CTEs, window functions, set operations, transactions and indexes
+* Prepared statements and defense against SQL injection
+
+### 7. Exercises
 
 Practice what you learn through programming challenges across three difficulty levels:
 
@@ -112,7 +124,13 @@ damn-usecase/
 │   └── index.md
 ├── exploits/
 │   ├── index.md
+│   ├── sqli.md
 │   └── xss.md
+├── sql/
+│   ├── advanced.md
+│   ├── beginner.md
+│   ├── index.md
+│   └── intermediate.md
 ├── regex/
 │   ├── basics.md
 │   ├── character-classes.md
@@ -150,7 +168,8 @@ damn-usecase/
 | `Gemfile` | Ruby dependencies |
 | `regex/` | Regular expression lessons |
 | `usecases/` | Practical programming examples |
-| `exploits/` | Security exploits and their defenses (starting with XSS) |
+| `exploits/` | Security exploits and their defenses (XSS, SQL injection) |
+| `sql/` | SQL lessons: Beginner, Intermediate and Advanced |
 | `exercises/` | Programming challenges |
 
 ---
@@ -186,7 +205,7 @@ Each topic follows a practical learning structure. The objective is not simply t
 
 Depending on the topic, examples and exercises may use:
 
-* **Languages:** C / C++, Python, JavaScript, PHP, Bash
+* **Languages:** C / C++, Python, JavaScript, PHP, SQL, Bash
 * **Tools & Standards:** Regular Expressions, Git & GitHub, Linux, Jekyll
 
 ---
