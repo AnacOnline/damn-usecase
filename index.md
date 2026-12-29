@@ -32,7 +32,7 @@ Discover how regex solves practical development problems.
 
 ### Exploits
 
-See how common vulnerabilities such as XSS and SQL injection are exploited, and how to defend against them.
+See how common vulnerabilities such as XSS, SQL injection and CSRF are exploited, and how to defend against them.
 
 [Explore Exploits →]({{ '/exploits/' | relative_url }})
 

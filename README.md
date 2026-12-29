@@ -93,6 +93,7 @@ Understand how common vulnerabilities are exploited in practice, and how to defe
 * Why blocklists built with `str_replace()` fail
 * Output escaping with `htmlspecialchars()` and defense in depth
 * SQL injection (SQLi): payloads, similar use cases and prepared statements
+* Cross-Site Request Forgery (CSRF): forged actions, CSRF tokens and `SameSite` cookies
 * Secure coding habits: context-aware escaping, CSP, cookie flags
 
 ### 6. SQL
@@ -123,6 +124,7 @@ damn-usecase/
 ├── exercises/
 │   └── index.md
 ├── exploits/
+│   ├── csrf.md
 │   ├── index.md
 │   ├── sqli.md
 │   └── xss.md
@@ -168,7 +170,7 @@ damn-usecase/
 | `Gemfile` | Ruby dependencies |
 | `regex/` | Regular expression lessons |
 | `usecases/` | Practical programming examples |
-| `exploits/` | Security exploits and their defenses (XSS, SQL injection) |
+| `exploits/` | Security exploits and their defenses (XSS, SQL injection, CSRF) |
 | `sql/` | SQL lessons: Beginner, Intermediate and Advanced |
 | `exercises/` | Programming challenges |
 
